@@ -1,0 +1,1839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yoga Day 2026 — Learning Quiz</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --gold: #c9a84c;
+  --gold-light: #f0d98a;
+  --gold-dark: #8a6b2a;
+  --saffron: #e07b2a;
+  --sky: #1a4a6b;
+  --sky-mid: #2d7db5;
+  --sky-light: #e8f4fc;
+  --deep: #0d1f2d;
+  --surface: #fdf9f2;
+  --surface-alt: #f5ede0;
+  --text: #1c1008;
+  --text-soft: #5a4a30;
+  --white: #ffffff;
+  --green: #2a6b4a;
+  --green-light: #e6f5ec;
+  --border: rgba(201,168,76,0.25);
+  --radius: 14px;
+  --radius-sm: 8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--surface);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── HEADER ── */
+.header {
+  background: var(--deep);
+  color: var(--white);
+  text-align: center;
+  padding: 2.5rem 1.5rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(201,168,76,0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+.header-badge {
+  display: inline-block;
+  background: rgba(201,168,76,0.15);
+  border: 1px solid rgba(201,168,76,0.4);
+  border-radius: 100px;
+  color: var(--gold-light);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 16px;
+  margin-bottom: 1rem;
+}
+.header h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--gold-light);
+  margin-bottom: 0.4rem;
+}
+.header h1 span { color: var(--white); }
+.header p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.6);
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.header-date {
+  margin-top: 1.2rem;
+  font-size: 13px;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+.header-college {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1.4rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid rgba(201,168,76,0.2);
+}
+.header-college-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(201,168,76,0.12);
+  border: 1px solid rgba(201,168,76,0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+.header-college-text {
+  text-align: left;
+}
+.header-college-text .college-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--gold-light);
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+}
+.header-college-text .college-sub {
+  font-size: 11px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.btn-whatsapp {
+  background: #25D366;
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 11px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+.btn-whatsapp:hover { background: #1da851; }
+.btn-whatsapp svg { width: 18px; height: 18px; fill: white; flex-shrink: 0; }
+.formspree-note {
+  background: rgba(201,168,76,0.08);
+  border: 1px dashed rgba(201,168,76,0.35);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1.1rem;
+  font-size: 12.5px;
+  color: var(--text-soft);
+  line-height: 1.65;
+  margin-bottom: 1.2rem;
+}
+.formspree-note strong { color: var(--sky); }
+.mandala {
+  position: absolute;
+  right: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 220px;
+  height: 220px;
+  opacity: 0.06;
+}
+.mandala-left {
+  left: -60px;
+  right: auto;
+}
+
+/* ── NAV TABS ── */
+.nav {
+  background: var(--deep);
+  border-bottom: 1px solid rgba(201,168,76,0.2);
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  overflow-x: auto;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav-btn {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.45);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  padding: 14px 20px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+.nav-btn.active {
+  color: var(--gold-light);
+  border-bottom-color: var(--gold);
+}
+.nav-btn:hover:not(.active) { color: rgba(255,255,255,0.75); }
+.nav-btn .lock-icon { margin-left: 5px; opacity: 0.5; font-size: 11px; }
+
+/* ── PAGES ── */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ── REGISTRATION ── */
+.reg-wrap {
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+.card h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--sky);
+  margin-bottom: 0.4rem;
+}
+.card p.sub {
+  font-size: 14px;
+  color: var(--text-soft);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+.form-group { margin-bottom: 1.2rem; }
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-soft);
+  margin-bottom: 6px;
+  letter-spacing: 0.02em;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--surface);
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+}
+.btn-primary {
+  background: var(--deep);
+  color: var(--gold-light);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 13px 28px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s, transform 0.1s;
+  letter-spacing: 0.02em;
+}
+.btn-primary:hover { background: #1a3045; }
+.btn-primary:active { transform: scale(0.99); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--sky);
+  border: 1px solid var(--sky-mid);
+  border-radius: var(--radius-sm);
+  padding: 10px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-outline:hover { background: var(--sky-light); }
+
+.philosophy-note {
+  background: var(--sky-light);
+  border-left: 3px solid var(--sky-mid);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 1rem 1.2rem;
+  font-size: 13px;
+  color: var(--sky);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+/* ── ROUND CARDS ── */
+.rounds-wrap {
+  max-width: 860px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+.rounds-wrap h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  color: var(--text);
+}
+.rounds-wrap > p {
+  font-size: 14px;
+  color: var(--text-soft);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+.rounds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+}
+.round-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+}
+.round-card:hover { box-shadow: 0 4px 24px rgba(201,168,76,0.15); }
+.round-card.locked { opacity: 0.6; cursor: not-allowed; }
+.round-card-top {
+  padding: 1.4rem 1.4rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+.round-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 100px;
+  margin-bottom: 0.8rem;
+}
+.round-tag.open { background: var(--green-light); color: var(--green); }
+.round-tag.locked-tag { background: var(--surface-alt); color: var(--text-soft); }
+.round-tag.completed { background: #e8f0fe; color: #1a56db; }
+.round-card-top h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  color: var(--text);
+}
+.round-card-top p {
+  font-size: 13px;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+.round-card-bottom {
+  padding: 1rem 1.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.round-meta {
+  font-size: 12px;
+  color: var(--text-soft);
+  display: flex;
+  gap: 14px;
+}
+.round-meta span::before {
+  content: '·';
+  margin-right: 6px;
+  opacity: 0.4;
+}
+.round-meta span:first-child::before { display: none; }
+.round-action {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--sky);
+  text-decoration: none;
+}
+
+/* ── NOTES PAGE ── */
+.notes-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+.notes-header {
+  text-align: center;
+  padding: 2rem 0 2.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+.notes-header .round-num {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--saffron);
+  margin-bottom: 0.6rem;
+}
+.notes-header h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+.notes-header p {
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+.notes-section {
+  margin-bottom: 2rem;
+}
+.notes-section h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--sky);
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+.notes-section p, .notes-section li {
+  font-size: 14.5px;
+  color: var(--text);
+  line-height: 1.75;
+  margin-bottom: 0.5rem;
+}
+.notes-section ul { padding-left: 1.4rem; }
+.notes-section li { margin-bottom: 0.4rem; }
+.highlight-box {
+  background: var(--surface-alt);
+  border-left: 3px solid var(--gold);
+  padding: 1rem 1.2rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-soft);
+  margin: 1rem 0;
+  font-style: italic;
+}
+.notes-ready-btn {
+  text-align: center;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.notes-ready-btn p {
+  font-size: 14px;
+  color: var(--text-soft);
+  margin-bottom: 1rem;
+}
+
+/* ── QUIZ ENGINE ── */
+.quiz-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+.quiz-progress {
+  margin-bottom: 2rem;
+}
+.quiz-progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-soft);
+  margin-bottom: 8px;
+}
+.progress-bar {
+  height: 4px;
+  background: var(--surface-alt);
+  border-radius: 100px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--saffron));
+  border-radius: 100px;
+  transition: width 0.4s ease;
+}
+.q-category {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--saffron);
+  margin-bottom: 0.6rem;
+}
+.q-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+  margin-bottom: 2rem;
+}
+.options-grid { display: flex; flex-direction: column; gap: 10px; margin-bottom: 2rem; }
+.option-btn {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  text-align: left;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.5;
+}
+.option-btn:hover:not(:disabled) {
+  border-color: var(--gold);
+  background: var(--surface);
+}
+.option-btn.selected {
+  border-color: var(--sky-mid);
+  background: var(--sky-light);
+}
+.option-btn.correct {
+  border-color: var(--green);
+  background: var(--green-light);
+}
+.option-btn.wrong {
+  border-color: #c0392b;
+  background: #fdf0ee;
+}
+.option-btn:disabled { cursor: default; }
+.option-label {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--surface-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  flex-shrink: 0;
+  color: var(--text-soft);
+}
+.option-btn.correct .option-label { background: var(--green); color: var(--white); }
+.option-btn.wrong .option-label { background: #c0392b; color: var(--white); }
+
+.reflection-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1.2rem;
+  margin-bottom: 2rem;
+}
+.reflection-box label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-soft);
+  margin-bottom: 8px;
+}
+.reflection-box textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  background: var(--white);
+  resize: none;
+  outline: none;
+  height: 80px;
+  transition: border-color 0.2s;
+}
+.reflection-box textarea:focus { border-color: var(--gold); }
+
+.explanation-card {
+  background: #fffbf0;
+  border: 1px solid rgba(201,168,76,0.35);
+  border-radius: var(--radius-sm);
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  display: none;
+}
+.explanation-card.show { display: block; }
+.explanation-card .exp-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 0.5rem;
+}
+.explanation-card p {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.7;
+}
+.explanation-card .deeper {
+  margin-top: 0.7rem;
+  font-size: 13px;
+  color: var(--text-soft);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.quiz-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.time-note {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+/* ── RESULT PAGE ── */
+.result-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+.result-hero {
+  text-align: center;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+.result-sun {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+.result-hero h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+.result-hero p {
+  font-size: 14px;
+  color: var(--text-soft);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+.score-ring {
+  display: inline-block;
+  background: var(--deep);
+  color: var(--gold-light);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  line-height: 100px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+.result-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+.btn-cert {
+  background: var(--gold);
+  color: var(--deep);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 12px 24px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-cert:hover { background: var(--gold-dark); color: var(--white); }
+
+.answers-review { margin-bottom: 2rem; }
+.answers-review h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: var(--sky);
+}
+.review-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.8rem;
+}
+.review-item .rq {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  line-height: 1.5;
+}
+.review-item .ra {
+  font-size: 13px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+.review-item .ra.correct { color: var(--green); }
+.review-item .ra.wrong { color: #c0392b; }
+.review-item .re {
+  font-size: 13px;
+  color: var(--text-soft);
+  font-style: italic;
+  margin-top: 0.4rem;
+  line-height: 1.6;
+  border-top: 1px solid var(--border);
+  padding-top: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+/* ── LEARNING WALL ── */
+.wall-wrap {
+  max-width: 860px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem 4rem;
+}
+.wall-wrap h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+.wall-wrap > p {
+  font-size: 14px;
+  color: var(--text-soft);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+.wall-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+.wall-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  text-align: center;
+}
+.wall-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--deep);
+  color: var(--gold-light);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.8rem;
+  font-weight: 500;
+}
+.wall-name { font-size: 14px; font-weight: 500; margin-bottom: 0.25rem; }
+.wall-meta { font-size: 12px; color: var(--text-soft); line-height: 1.5; }
+.wall-badges { display: flex; justify-content: center; gap: 4px; margin-top: 0.7rem; }
+.wall-badge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 100px;
+  background: var(--surface-alt);
+  color: var(--text-soft);
+}
+.wall-badge.done { background: var(--green-light); color: var(--green); }
+
+/* ── CERTIFICATE (hidden, rendered on demand) ── */
+#cert-canvas { display: none; }
+
+/* ── MISC ── */
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 2rem 0;
+}
+.footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 12px;
+  color: var(--text-soft);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.7rem; }
+  .q-text { font-size: 1.25rem; }
+  .mandala { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<div class="header">
+  <svg class="mandala" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="90" stroke="white" stroke-width="0.8"/>
+    <circle cx="100" cy="100" r="70" stroke="white" stroke-width="0.5"/>
+    <circle cx="100" cy="100" r="50" stroke="white" stroke-width="0.5"/>
+    <circle cx="100" cy="100" r="30" stroke="white" stroke-width="0.5"/>
+    <circle cx="100" cy="100" r="10" stroke="white" stroke-width="0.8"/>
+    <line x1="100" y1="10" x2="100" y2="190" stroke="white" stroke-width="0.4"/>
+    <line x1="10" y1="100" x2="190" y2="100" stroke="white" stroke-width="0.4"/>
+    <line x1="27" y1="27" x2="173" y2="173" stroke="white" stroke-width="0.4"/>
+    <line x1="173" y1="27" x2="27" y2="173" stroke="white" stroke-width="0.4"/>
+    <line x1="10" y1="65" x2="190" y2="135" stroke="white" stroke-width="0.3"/>
+    <line x1="10" y1="135" x2="190" y2="65" stroke="white" stroke-width="0.3"/>
+    <line x1="65" y1="10" x2="135" y2="190" stroke="white" stroke-width="0.3"/>
+    <line x1="135" y1="10" x2="65" y2="190" stroke="white" stroke-width="0.3"/>
+    <polygon points="100,20 115,95 190,100 115,105 100,180 85,105 10,100 85,95" fill="white" opacity="0.5"/>
+  </svg>
+  <svg class="mandala mandala-left" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="90" stroke="white" stroke-width="0.8"/>
+    <circle cx="100" cy="100" r="70" stroke="white" stroke-width="0.5"/>
+    <circle cx="100" cy="100" r="50" stroke="white" stroke-width="0.5"/>
+    <circle cx="100" cy="100" r="30" stroke="white" stroke-width="0.5"/>
+    <circle cx="100" cy="100" r="10" stroke="white" stroke-width="0.8"/>
+    <line x1="100" y1="10" x2="100" y2="190" stroke="white" stroke-width="0.4"/>
+    <line x1="10" y1="100" x2="190" y2="100" stroke="white" stroke-width="0.4"/>
+    <line x1="27" y1="27" x2="173" y2="173" stroke="white" stroke-width="0.4"/>
+    <line x1="173" y1="27" x2="27" y2="173" stroke="white" stroke-width="0.4"/>
+    <polygon points="100,20 115,95 190,100 115,105 100,180 85,105 10,100 85,95" fill="white" opacity="0.5"/>
+  </svg>
+  <div class="header-college">
+    <div class="header-college-logo">🕉️</div>
+    <div class="header-college-text">
+      <div class="college-name">Vethathiri Maharishi College of Yoga</div>
+      <div class="college-sub">presents · International Yoga Day 2026</div>
+    </div>
+  </div>
+  <div class="header-badge">International Yoga Day 2026</div>
+  <h1>Yoga <span>Learning</span><br>Quiz</h1>
+  <p>A journey through traditional yoga & the sky yoga wisdom of Vethathiri Maharishi — for yogic professionals</p>
+  <div class="header-date">21 June 2026 · One hour · Three rounds of discovery</div>
+</div>
+
+<!-- ── NAV ── -->
+<nav class="nav" id="mainNav">
+  <button class="nav-btn active" onclick="showPage('home')">Home</button>
+  <button class="nav-btn" onclick="showPage('reg')" id="navReg">Register</button>
+  <button class="nav-btn" onclick="tryOpenNotes(1)" id="navR1">Round 1<span class="lock-icon">🔒</span></button>
+  <button class="nav-btn" onclick="tryOpenNotes(2)" id="navR2">Round 2<span class="lock-icon">🔒</span></button>
+  <button class="nav-btn" onclick="tryOpenNotes(3)" id="navR3">Round 3<span class="lock-icon">🔒</span></button>
+  <button class="nav-btn" onclick="showPage('wall')">Learning Wall</button>
+</nav>
+
+<!-- ══════════════════════════════ HOME PAGE ══════════════════════════════ -->
+<div class="page active" id="page-home">
+  <div class="rounds-wrap">
+    <h2>Welcome, Yogic Explorer</h2>
+    <p>This is not a competition. It is a space to deepen your understanding of yoga's roots, Vethathiri Maharishi's sky yoga philosophy, and the living practice of a professional yogi. Complete all three rounds to receive your certificate.</p>
+
+    <div class="philosophy-note" style="margin-bottom:2rem;">
+      <strong>How it works:</strong> Each round has a pre-reading notes page — study it, then unlock the quiz. Questions arrive one at a time. There is no back button. Reflect honestly. After each answer, a deeper explanation appears. This is your learning journal, not a test.
+    </div>
+
+    <div class="rounds-grid">
+      <div class="round-card" onclick="tryOpenNotes(1)">
+        <div class="round-card-top">
+          <div class="round-tag open" id="tag1">Open</div>
+          <h3>Round 1 — Roots of Yoga</h3>
+          <p>Patanjali's Ashtanga, the Yoga Sutras, Prana & Pranayama, and the classical foundations every yoga professional should know.</p>
+        </div>
+        <div class="round-card-bottom">
+          <div class="round-meta">
+            <span>8 questions</span>
+            <span>~18 min</span>
+          </div>
+          <span class="round-action" id="actionR1">Read notes →</span>
+        </div>
+      </div>
+      <div class="round-card locked" id="card2" onclick="tryOpenNotes(2)">
+        <div class="round-card-top">
+          <div class="round-tag locked-tag" id="tag2">🔒 Locked</div>
+          <h3>Round 2 — Sky Yoga & Vethathiri</h3>
+          <p>Simplified Kundalini Yoga, Universal Peace, the cosmic energy concept, and the unique vision of Vethathiri Maharishi.</p>
+        </div>
+        <div class="round-card-bottom">
+          <div class="round-meta">
+            <span>8 questions</span>
+            <span>~18 min</span>
+          </div>
+          <span class="round-action" id="actionR2">Complete Round 1 first</span>
+        </div>
+      </div>
+      <div class="round-card locked" id="card3" onclick="tryOpenNotes(3)">
+        <div class="round-card-top">
+          <div class="round-tag locked-tag" id="tag3">🔒 Locked</div>
+          <h3>Round 3 — Integration & Practice</h3>
+          <p>Applying yogic wisdom in a professional context, Yoga Day 2026 theme, and your personal teaching philosophy.</p>
+        </div>
+        <div class="round-card-bottom">
+          <div class="round-meta">
+            <span>8 questions</span>
+            <span>~18 min</span>
+          </div>
+          <span class="round-action" id="actionR3">Complete Round 2 first</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ REGISTER PAGE ══════════════════════════════ -->
+<div class="page" id="page-reg">
+  <div class="reg-wrap">
+    <div class="card">
+      <h2>Begin Your Journey</h2>
+      <p class="sub">Register once — your progress is saved in this session. Your name will appear on the Learning Wall and your certificate upon completion.</p>
+      <div class="formspree-note">
+        <strong>For organisers:</strong> Registration details are emailed to you via Formspree. To activate this, sign up free at <strong>formspree.io</strong>, create a form, and replace <code>YOUR_FORMSPREE_ID</code> in the HTML with your form ID. Until then, registrations save locally only.
+      </div>
+      <div class="philosophy-note">
+        This quiz is designed for yoga professionals to learn and grow. Questions draw from the pre-reading notes provided in each round. Honest engagement is its own reward.
+      </div>
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="regName" placeholder="As you wish it on the certificate" />
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="regEmail" placeholder="your@email.com" />
+      </div>
+      <div class="form-group">
+        <label>Phone / WhatsApp (optional)</label>
+        <input type="text" id="regPhone" placeholder="+91 98765 43210" />
+      </div>
+      <div class="form-group">
+        <label>City / Location</label>
+        <input type="text" id="regCity" placeholder="Chennai, Tamil Nadu" />
+      </div>
+      <div class="form-group">
+        <label>Yoga Lineage / Tradition</label>
+        <input type="text" id="regLineage" placeholder="e.g. Iyengar, Sivananda, SKY Yoga…" />
+      </div>
+      <div class="form-group">
+        <label>Years of Practice / Teaching</label>
+        <select id="regYears">
+          <option value="">Select…</option>
+          <option>Less than 2 years</option>
+          <option>2–5 years</option>
+          <option>5–10 years</option>
+          <option>10–20 years</option>
+          <option>More than 20 years</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>One word that yoga means to you</label>
+        <input type="text" id="regWord" placeholder="e.g. Union, Stillness, Liberation…" />
+      </div>
+      <button class="btn-primary" onclick="register()">Enter the Learning Space →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ NOTES PAGES ══════════════════════════════ -->
+
+<!-- Notes Round 1 -->
+<div class="page" id="page-notes1">
+  <div class="notes-wrap">
+    <div class="notes-header">
+      <div class="round-num">Round 1 of 3 · Pre-Reading</div>
+      <h2>Roots of Yoga — Classical Foundations</h2>
+      <p>Read this before starting Round 1. Questions will draw from the concepts below. Take your time — this is your preparation, not a race.</p>
+    </div>
+
+    <div class="notes-section">
+      <h3>Patanjali's Yoga Sutras</h3>
+      <p>The Yoga Sutras of Patanjali (circa 400 CE) is the foundational text of classical yoga philosophy, comprising 196 aphorisms. Patanjali defines yoga in the second sutra: <em>Yogaś citta-vṛtti-nirodhaḥ</em> — yoga is the cessation of the fluctuations of the mind.</p>
+      <p>The Sutras are organised into four chapters (Pādas): Samadhi Pada (on contemplation), Sadhana Pada (on practice), Vibhuti Pada (on powers), and Kaivalya Pada (on liberation).</p>
+    </div>
+
+    <div class="notes-section">
+      <h3>Ashtanga — The Eight Limbs</h3>
+      <p>Patanjali's Ashtanga Yoga describes eight sequential limbs:</p>
+      <ul>
+        <li><strong>Yama</strong> — ethical restraints (ahimsa, satya, asteya, brahmacharya, aparigraha)</li>
+        <li><strong>Niyama</strong> — personal observances (saucha, santosha, tapas, svadhyaya, ishvara pranidhana)</li>
+        <li><strong>Asana</strong> — physical posture (originally meaning a stable, comfortable seat for meditation)</li>
+        <li><strong>Pranayama</strong> — regulation of life force through breath</li>
+        <li><strong>Pratyahara</strong> — withdrawal of the senses</li>
+        <li><strong>Dharana</strong> — concentration</li>
+        <li><strong>Dhyana</strong> — meditation (sustained awareness)</li>
+        <li><strong>Samadhi</strong> — complete absorption; union of the meditator with the object of meditation</li>
+      </ul>
+    </div>
+
+    <div class="notes-section">
+      <h3>Prana and Pranayama</h3>
+      <p>Prana is the universal life force that flows through all living beings. In the body it moves through nadis (energy channels). The three principal nadis are Ida (left, lunar, cooling), Pingala (right, solar, heating), and Sushumna (central, the path of kundalini).</p>
+      <p>The five vayus (sub-pranas) are: Prana (inward, chest), Apana (downward, elimination), Samana (equalising, digestion), Udana (upward, speech), and Vyana (pervading, circulation).</p>
+      <div class="highlight-box">"When the breath wanders, the mind is also unsteady. But when the breath is calmed, the mind too will be still." — Hatha Yoga Pradipika</div>
+    </div>
+
+    <div class="notes-section">
+      <h3>Yoga Day 2026 Theme</h3>
+      <p>The theme for International Yoga Day 2026, as declared by the United Nations, is <strong>"Yoga for One Earth, One Health"</strong> — emphasising the interconnectedness of personal wellbeing, planetary health, and collective consciousness. Yoga is positioned as a bridge between the individual self and the universal self.</p>
+    </div>
+
+    <div class="notes-section">
+      <h3>Key Terms to Know</h3>
+      <ul>
+        <li><strong>Citta</strong> — the field of consciousness; mind-stuff</li>
+        <li><strong>Vritti</strong> — mental fluctuations or thought waves</li>
+        <li><strong>Klesha</strong> — afflictions; the five root causes of suffering (avidya, asmita, raga, dvesha, abhinivesha)</li>
+        <li><strong>Kaivalya</strong> — absolute liberation; the highest aim of Raja Yoga</li>
+        <li><strong>Svadhyaya</strong> — self-study; inquiry into one's own nature</li>
+      </ul>
+    </div>
+
+    <div class="notes-ready-btn">
+      <p>You have read the notes for Round 1. Begin when you feel ready.</p>
+      <button class="btn-primary" onclick="startQuiz(1)">Start Round 1 Quiz →</button>
+    </div>
+  </div>
+</div>
+
+<!-- Notes Round 2 -->
+<div class="page" id="page-notes2">
+  <div class="notes-wrap">
+    <div class="notes-header">
+      <div class="round-num">Round 2 of 3 · Pre-Reading</div>
+      <h2>Sky Yoga & Vethathiri Maharishi</h2>
+      <p>Read this carefully. Vethathiri Maharishi's philosophy is distinctive — understand both the traditional roots and what makes SKY Yoga unique.</p>
+    </div>
+
+    <div class="notes-section">
+      <h3>Who Was Vethathiri Maharishi?</h3>
+      <p>Vethathiri Maharishi (1911–2006) was an Indian philosopher, spiritual leader, and yoga master from Tamil Nadu. He founded the World Community Service Centre (WCSC) and developed Simplified Kundalini Yoga (SKY), which integrates ancient wisdom with a scientific, accessible approach to self-realisation.</p>
+      <p>His core vision: that every human being has the right and capacity to attain peace, health, and spiritual clarity — regardless of background, education, or religious affiliation.</p>
+    </div>
+
+    <div class="notes-section">
+      <h3>Simplified Kundalini Yoga (SKY)</h3>
+      <p>SKY Yoga is a systematic practice developed by Vethathiri Maharishi that includes:</p>
+      <ul>
+        <li><strong>Kaya Kalpa</strong> — a set of physical rejuvenation exercises to harmonise the body's energy</li>
+        <li><strong>Kayakalpa Yoga</strong> — practices to slow the ageing process and purify the subtle body</li>
+        <li><strong>Meditation</strong> — focus on the "body magnetic force" (the intrinsic energy field of the individual)</li>
+        <li><strong>Introspection and Neutralisation</strong> — a daily practice of examining and dissolving negative thoughts before sleep</li>
+        <li><strong>Prayer/Blessing</strong> — a practice of radiating goodwill to all beings</li>
+      </ul>
+      <div class="highlight-box">"The magnetic field of the body is the life force. When you understand it, you understand yourself." — Vethathiri Maharishi</div>
+    </div>
+
+    <div class="notes-section">
+      <h3>Sky Yoga — The Cosmic Dimension</h3>
+      <p>The term "Sky Yoga" in Vethathiri's philosophy refers to the practice of expanding one's awareness from the individual self to the infinite sky of pure consciousness. Key concepts:</p>
+      <ul>
+        <li><strong>Absolute Space (Moolam)</strong> — the primordial substratum from which the universe evolves; equivalent to pure consciousness</li>
+        <li><strong>Will Force (Sakti)</strong> — the dynamic creative principle that emerges from Absolute Space</li>
+        <li><strong>Condensation theory</strong> — Vethathiri's explanation of how consciousness condenses into matter (space → energy → matter)</li>
+        <li><strong>Universal Peace</strong> — the natural state of the self when the individual merges back into cosmic consciousness</li>
+      </ul>
+    </div>
+
+    <div class="notes-section">
+      <h3>The Five Fold Path of Vethathiri</h3>
+      <ul>
+        <li>1. Physical health — through Kaya Kalpa exercises</li>
+        <li>2. Sensory discipline — conscious regulation of the five senses</li>
+        <li>3. Mental clarity — introspection, thought purification</li>
+        <li>4. Spiritual enlightenment — meditation on the magnetic force / kundalini</li>
+        <li>5. World peace — the natural outcome of individual transformation</li>
+      </ul>
+    </div>
+
+    <div class="notes-ready-btn">
+      <p>You have read the notes for Round 2. Begin when you feel ready.</p>
+      <button class="btn-primary" onclick="startQuiz(2)">Start Round 2 Quiz →</button>
+    </div>
+  </div>
+</div>
+
+<!-- Notes Round 3 -->
+<div class="page" id="page-notes3">
+  <div class="notes-wrap">
+    <div class="notes-header">
+      <div class="round-num">Round 3 of 3 · Pre-Reading</div>
+      <h2>Integration — Yoga in Professional Practice</h2>
+      <p>This final round bridges classical knowledge, Vethathiri's vision, and your role as a yoga professional. Reflect before you read.</p>
+    </div>
+
+    <div class="notes-section">
+      <h3>The Yoga Professional's Role</h3>
+      <p>A yoga teacher is not merely an instructor of postures — they are a facilitator of inner transformation. The professional yogi holds space for students to encounter themselves. This requires:</p>
+      <ul>
+        <li>A grounded personal practice (self-knowledge before teaching others)</li>
+        <li>Understanding of anatomy, physiology, and contraindications</li>
+        <li>Ethical conduct aligned with Yama and Niyama</li>
+        <li>Cultural sensitivity and awareness of yoga's Indian roots</li>
+        <li>Continuous learning — svadhyaya as a professional commitment</li>
+      </ul>
+    </div>
+
+    <div class="notes-section">
+      <h3>Bridging Traditional and Contemporary Yoga</h3>
+      <p>The global popularity of yoga has led to both opportunities and challenges. Professionals are called to:</p>
+      <ul>
+        <li>Honour the philosophical depth of yoga, not reduce it to exercise</li>
+        <li>Adapt teachings accessibly without stripping spiritual essence</li>
+        <li>Acknowledge sources — Patanjali, Vethathiri, and other masters</li>
+        <li>Integrate evidence-based understanding of yoga's health benefits</li>
+      </ul>
+      <div class="highlight-box">"Yoga is not about touching your toes. It is about what you learn on the way down." — Jigar Gor</div>
+    </div>
+
+    <div class="notes-section">
+      <h3>Yoga Day 2026 — Professional Responsibility</h3>
+      <p>Under the theme "Yoga for One Earth, One Health," professionals are invited to:</p>
+      <ul>
+        <li>Connect yoga practice to ecological awareness and sustainability</li>
+        <li>Emphasise yoga's role in mental health — anxiety, burnout, and resilience</li>
+        <li>Promote community-based yoga that is inclusive and affordable</li>
+        <li>Position yoga as a complement (not replacement) to modern healthcare</li>
+      </ul>
+    </div>
+
+    <div class="notes-section">
+      <h3>Vethathiri's Vision for Yoga Professionals</h3>
+      <p>Vethathiri Maharishi emphasised that the purpose of yoga instruction is ultimately world peace through individual transformation. A teacher who has practised introspection and neutralisation of negative thoughts naturally radiates calm — this is the most powerful teaching. He urged professionals to:</p>
+      <ul>
+        <li>Practice the five-fold path themselves before teaching</li>
+        <li>See students as "fellow seekers" not subordinates</li>
+        <li>Root teaching in compassion (karuna) and universal goodwill</li>
+      </ul>
+    </div>
+
+    <div class="notes-ready-btn">
+      <p>You have read the notes for Round 3. This is the final round. Reflect deeply.</p>
+      <button class="btn-primary" onclick="startQuiz(3)">Start Round 3 Quiz →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ QUIZ ENGINE ══════════════════════════════ -->
+<div class="page" id="page-quiz">
+  <div class="quiz-wrap">
+    <div class="quiz-progress">
+      <div class="quiz-progress-info">
+        <span id="qProgressLabel">Question 1 of 8</span>
+        <span id="qRoundLabel">Round 1</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:12%"></div></div>
+    </div>
+    <div id="quizContent"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ RESULT PAGE ══════════════════════════════ -->
+<div class="page" id="page-result">
+  <div class="result-wrap">
+    <div class="result-hero">
+      <span class="result-sun">☀️</span>
+      <div class="score-ring" id="scoreDisplay">0/8</div>
+      <h2 id="resultTitle">Round Complete</h2>
+      <p id="resultMsg">Every answer you explored deepens your practice.</p>
+      <div class="result-actions">
+        <button class="btn-outline" onclick="continueJourney()" id="continueBtn">Continue to Round 2 →</button>
+        <button class="btn-outline" onclick="showPage('wall')">See Learning Wall</button>
+        <button class="btn-whatsapp" onclick="shareWhatsApp()">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Share
+        </button>
+      </div>
+    </div>
+    <div class="answers-review">
+      <h3>Answer Explanations</h3>
+      <div id="reviewList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ FINAL RESULT ══════════════════════════════ -->
+<div class="page" id="page-final">
+  <div class="result-wrap">
+    <div class="result-hero">
+      <span class="result-sun">🕉️</span>
+      <div class="score-ring" id="finalScoreDisplay">24/24</div>
+      <h2>Journey Complete</h2>
+      <p id="finalMsg">You have completed all three rounds of the Yoga Day 2026 Learning Quiz. May your practice and teaching continue to flourish.</p>
+      <div class="result-actions">
+        <button class="btn-cert" onclick="generateCert()">Download Certificate</button>
+        <button class="btn-outline" onclick="showPage('wall')">See Learning Wall</button>
+        <button class="btn-whatsapp" onclick="shareWhatsAppFinal()">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Share Certificate
+        </button>
+      </div>
+    </div>
+    <div id="finalReviewList"></div>
+    <canvas id="cert-canvas" width="1200" height="848"></canvas>
+  </div>
+</div>
+
+<!-- ══════════════════════════════ LEARNING WALL ══════════════════════════════ -->
+<div class="page" id="page-wall">
+  <div class="wall-wrap">
+    <h2>Learning Wall</h2>
+    <p>Every practitioner who participates is celebrated here — not for their score, but for their commitment to growth. This is your community of fellow seekers.</p>
+    <div class="wall-grid" id="wallGrid"></div>
+  </div>
+</div>
+
+<div class="footer">
+  <strong>Vethathiri Maharishi College of Yoga</strong><br>
+  Yoga Day Learning Quiz 2026 · Inspired by Vethathiri Maharishi's vision of universal peace through yoga<br>
+  Built for yoga professionals · Not a competition, but a community of learning
+</div>
+
+<script>
+const Q = {
+  1: [
+    {
+      cat: "Yoga Sutras",
+      q: "Patanjali defines yoga in the second sutra as the cessation of what?",
+      opts: ["Physical movement", "Fluctuations of the mind (citta vritti)", "Individual ego", "Sensory experience"],
+      ans: 1,
+      exp: "Yogaś citta-vṛtti-nirodhaḥ (Sutra I.2) — yoga is the cessation of the fluctuations (vritti) of the mind-field (citta). This definition places yoga firmly in the realm of consciousness, not merely physical practice.",
+      deeper: "The five types of vritti Patanjali identifies are: pramana (valid knowledge), viparyaya (error), vikalpa (imagination), nidra (sleep), and smriti (memory)."
+    },
+    {
+      cat: "Ashtanga Yoga",
+      q: "In Patanjali's Ashtanga framework, Pratyahara is best described as:",
+      opts: ["A physical posture for meditation", "Breath regulation for calming the nervous system", "Withdrawal of the senses from external objects", "The state of complete absorption in the object"],
+      ans: 2,
+      exp: "Pratyahara (5th limb) is the practice of drawing the senses inward — like a tortoise withdrawing its limbs. It is the bridge between the outer limbs (yama, niyama, asana, pranayama) and the inner limbs (dharana, dhyana, samadhi).",
+      deeper: "Without pratyahara, the mind is constantly pulled outward by sensory data. The practice prepares the ground for concentration (dharana)."
+    },
+    {
+      cat: "Prana & Nadis",
+      q: "The nadi that runs through the spine and is considered the primary path for kundalini energy is:",
+      opts: ["Ida", "Pingala", "Sushumna", "Chitrini"],
+      ans: 2,
+      exp: "Sushumna is the central nadi running through the spinal column from the root (muladhara) to the crown (sahasrara). When ida (left, lunar) and pingala (right, solar) are balanced, prana flows freely through sushumna.",
+      deeper: "Within sushumna lie three more subtle channels: Vajrini, Chitrini, and Brahma nadi — each progressively more subtle, carrying higher frequencies of energy."
+    },
+    {
+      cat: "The Five Kleshas",
+      q: "Which klesha (affliction) does Patanjali identify as the root of all other afflictions?",
+      opts: ["Raga (attachment)", "Asmita (ego)", "Avidya (ignorance)", "Abhinivesha (fear of death)"],
+      ans: 2,
+      exp: "Avidya — spiritual ignorance or the misidentification of the real with the unreal — is the root klesha from which all others arise. We suffer because we mistake the impermanent for permanent, the impure for pure, the self for non-self.",
+      deeper: "The removal of avidya through sustained practice and non-attachment (abhyasa and vairagya) is the central project of yoga as a liberative path."
+    },
+    {
+      cat: "Pranayama",
+      q: "Among the five vayus, which one governs elimination and moves in a downward direction?",
+      opts: ["Prana vayu", "Apana vayu", "Samana vayu", "Udana vayu"],
+      ans: 1,
+      exp: "Apana vayu governs elimination, menstruation, childbirth, and the downward-outward movement of energy. It resides in the lower abdomen. Imbalance in apana is linked to anxiety and feelings of ungroundedness.",
+      deeper: "In pranayama practices like Mula Bandha, we work to lift apana upward to meet prana, creating the energetic union that supports deeper meditative states."
+    },
+    {
+      cat: "Yoga Sutras",
+      q: "The fourth and final chapter of Patanjali's Yoga Sutras is called:",
+      opts: ["Samadhi Pada", "Sadhana Pada", "Vibhuti Pada", "Kaivalya Pada"],
+      ans: 3,
+      exp: "Kaivalya Pada (the chapter on liberation/aloneness) concludes the Yoga Sutras. Kaivalya means the absolute independence of the purusha (pure consciousness) from prakriti (matter) — the ultimate aim of Patanjali's yoga.",
+      deeper: "Kaivalya is sometimes translated as 'isolation' — not loneliness, but the pure state of the seer established in its own nature, free from the fluctuations of the mind."
+    },
+    {
+      cat: "Yoga Day 2026",
+      q: "The theme for International Yoga Day 2026 is:",
+      opts: ["Yoga for Peace and Harmony", "Yoga for One Earth, One Health", "Yoga for Humanity", "Yoga for Climate Action"],
+      ans: 1,
+      exp: "The 2026 theme 'Yoga for One Earth, One Health' reflects yoga's capacity to bridge individual wellbeing with planetary health — emphasising interconnectedness of all life and the responsibility yogis have toward the broader world.",
+      deeper: "This theme invites yoga professionals to connect their teaching explicitly with ecological awareness, mental health advocacy, and inclusive community practice."
+    },
+    {
+      cat: "Classical Yoga",
+      q: "In the context of Patanjali's Asana, what was the original primary purpose of an asana posture?",
+      opts: ["To strengthen and tone the physical body", "To create a stable, comfortable seat for meditation", "To purify the nadis through movement", "To express devotion through the body"],
+      ans: 1,
+      exp: "Patanjali's definition of asana (Sutra II.46) is 'sthira sukham asanam' — a posture that is steady and comfortable. The original purpose was preparation for extended meditation, not physical fitness or flexibility.",
+      deeper: "The elaborate asana systems we know today largely developed through the Hatha Yoga tradition (Hatha Yoga Pradipika, c. 15th century) — a significant expansion of Patanjali's brief treatment."
+    }
+  ],
+  2: [
+    {
+      cat: "Vethathiri Maharishi",
+      q: "Vethathiri Maharishi founded which organisation to spread Simplified Kundalini Yoga?",
+      opts: ["Ramakrishna Mission", "World Community Service Centre (WCSC)", "Integral Yoga Institute", "Kaivalyadhama"],
+      ans: 1,
+      exp: "The World Community Service Centre (WCSC), headquartered in Erode, Tamil Nadu, was founded by Vethathiri Maharishi to teach Simplified Kundalini Yoga (SKY) and spread his vision of universal peace through individual transformation.",
+      deeper: "Today WCSC has centres across India and internationally, continuing Maharishi's work of making yoga and meditation accessible to all people regardless of background."
+    },
+    {
+      cat: "SKY Yoga",
+      q: "In Vethathiri Maharishi's philosophy, 'Moolam' refers to:",
+      opts: ["The root chakra (Muladhara)", "Absolute Space — the primordial substratum of existence", "The teacher-student relationship", "The physical body's magnetic field"],
+      ans: 1,
+      exp: "Moolam (literally 'root' in Tamil) in Vethathiri's cosmology refers to Absolute Space — the eternal, undivided, self-aware substratum from which the entire universe evolves. It is pure consciousness in its unmanifest state.",
+      deeper: "Vethathiri's condensation theory explains how Moolam → Will Force → Energy → Matter, offering a yogic parallel to modern physics' exploration of the quantum vacuum."
+    },
+    {
+      cat: "Kaya Kalpa",
+      q: "Kaya Kalpa exercises in SKY Yoga are primarily designed to:",
+      opts: ["Develop flexibility for advanced asana", "Harmonise and rejuvenate the body's energy system", "Induce deep sleep and rest", "Strengthen the immune system through breathwork alone"],
+      ans: 1,
+      exp: "Kaya Kalpa (body preservation/rejuvenation) in Vethathiri's system is a set of exercises targeting the body's intrinsic magnetic force — working to slow cellular ageing, purify the subtle body, and maintain vitality.",
+      deeper: "Kaya Kalpa is practised with specific mudras, breathing, and awareness techniques that address both the gross physical body and the pranic body simultaneously."
+    },
+    {
+      cat: "SKY Yoga",
+      q: "Vethathiri Maharishi's practice of Introspection and Neutralisation is ideally performed:",
+      opts: ["At sunrise, before the day begins", "After physical exercise to cool the body", "Before sleep, to examine and dissolve negative thoughts", "During group meditation only"],
+      ans: 2,
+      exp: "Introspection (reviewing the day's thoughts and actions) and Neutralisation (dissolving negative impressions with compassion) is a daily evening practice in SKY Yoga. It prevents the accumulation of negative impressions in the subconscious.",
+      deeper: "This practice aligns with the yogic concept of chitta shuddhi (purification of mind-stuff). Vethathiri taught that unexamined negative thoughts create physical illness over time."
+    },
+    {
+      cat: "Vethathiri's Philosophy",
+      q: "According to Vethathiri Maharishi, world peace is:",
+      opts: ["A political achievement through governance", "The natural result of individual inner transformation", "Achieved only through religious harmony", "Dependent on scientific and technological progress"],
+      ans: 1,
+      exp: "Central to Vethathiri's vision: peace in the world cannot be legislated or imposed — it flowers naturally when individuals purify their own minds and experience their unity with all existence. Inner transformation is the only lasting path to outer peace.",
+      deeper: "This is why SKY Yoga begins with the individual — the five-fold path moves from physical health inward to spiritual realisation, and only then outward to world peace."
+    },
+    {
+      cat: "Sky Yoga",
+      q: "The concept of 'Sky Yoga' in Vethathiri's philosophy primarily refers to:",
+      opts: ["Yoga practised outdoors under the open sky", "Expanding awareness from individual self to infinite consciousness", "Pranayama techniques focusing on the breath as sky-like space", "The crown chakra's connection to the cosmos"],
+      ans: 1,
+      exp: "Sky Yoga is about expanding one's identity — from the small 'I' of the individual to the vast, open sky of pure awareness. The sky becomes a metaphor for consciousness itself: boundless, unchanging, and present everywhere equally.",
+      deeper: "Vethathiri often pointed to the sky as the closest physical pointer to the nature of pure consciousness — it holds everything, is affected by nothing, and is ever-present."
+    },
+    {
+      cat: "SKY Yoga",
+      q: "In Vethathiri's teaching, what does the 'body magnetic force' refer to?",
+      opts: ["The Earth's electromagnetic field as experienced during outdoor yoga", "The intrinsic life energy / bioenergy field of the individual being", "The force produced by specific asana alignments", "The attraction between guru and student"],
+      ans: 1,
+      exp: "The 'body magnetic force' or 'intrinsic magnetic force' is Vethathiri's term for the individual life force — similar to prana but described through a quasi-scientific lens accessible to modern practitioners. It is the subject of meditation in SKY Yoga.",
+      deeper: "Vethathiri's scientific framing was deliberate — he sought to make yoga philosophy comprehensible to educated modern people without reducing its spiritual depth."
+    },
+    {
+      cat: "Vethathiri's Path",
+      q: "The first step in Vethathiri Maharishi's Five-Fold Path is:",
+      opts: ["Spiritual enlightenment", "Sensory discipline", "Physical health", "Mental clarity"],
+      ans: 2,
+      exp: "Physical health is the foundation — Vethathiri taught that a healthy, energised body is the prerequisite for all higher practices. Without physical wellbeing, concentration, meditation, and spiritual growth are difficult to sustain.",
+      deeper: "This mirrors the Hatha Yoga tradition's understanding that working with the gross body creates the conditions for the subtle body (pranamaya kosha) to be purified and energised."
+    }
+  ],
+  3: [
+    {
+      cat: "Professional Practice",
+      q: "When a student with chronic lower back pain joins your class, the most aligned yogic response is:",
+      opts: ["Proceed with the full sequence — yoga is safe for everyone", "Teach the full class and advise modifications only if they struggle", "Conduct a brief intake, adapt the practice, and refer to a physio if needed", "Ask them to join only the pranayama and meditation portion"],
+      ans: 2,
+      exp: "The professional response integrates ahimsa (non-harm), svadhyaya (self-inquiry extended to understanding the student), and competence: a brief intake, thoughtful adaptation, and appropriate referral. Yoga is not one-size-fits-all.",
+      deeper: "Vethathiri Maharishi emphasised seeing students as 'fellow seekers' — this requires genuine attention to where they are, not just delivering a curriculum."
+    },
+    {
+      cat: "Yoga Day 2026",
+      q: "Under the 2026 theme 'Yoga for One Earth, One Health', a yoga teacher most authentically embodies this theme by:",
+      opts: ["Teaching only outdoors in natural settings", "Connecting their practice to ecological awareness and community wellbeing", "Focusing exclusively on physical health benefits of yoga", "Organising international yoga retreats"],
+      ans: 1,
+      exp: "The theme calls for integration — connecting personal yoga practice to planetary awareness, community health, and collective consciousness. It is a call for yoga to move beyond the individual mat into social and ecological responsibility.",
+      deeper: "This connects to Vethathiri's vision: personal transformation naturally extends outward. A yogi who has cultivated inner peace becomes a source of peace in their community and world."
+    },
+    {
+      cat: "Ethics in Teaching",
+      q: "Svadhyaya as a professional commitment for a yoga teacher primarily means:",
+      opts: ["Reading all classical yoga texts before teaching", "Continuous self-inquiry and honest reflection on one's teaching and practice", "Teaching only the lineage in which one was trained", "Keeping a daily journal of student progress"],
+      ans: 1,
+      exp: "Svadhyaya (self-study) is a living practice — not just reading texts, but turning honest awareness on one's own motivations, blind spots, teaching patterns, and growth edges. The teacher who practises svadhyaya is always a student.",
+      deeper: "Vethathiri's introspection and neutralisation practice is a systematic form of svadhyaya — making self-inquiry a daily discipline rather than an occasional retreat exercise."
+    },
+    {
+      cat: "Bridging Traditions",
+      q: "The Hatha Yoga Pradipika (c. 15th century) significantly expanded upon Patanjali by:",
+      opts: ["Adding three new limbs to Ashtanga Yoga", "Developing an elaborate system of asana, pranayama, mudra, and bandha", "Defining yoga as Union of Shiva and Shakti only", "Removing the philosophical framework in favour of physical practice"],
+      ans: 1,
+      exp: "The Hatha Yoga Pradipika (attributed to Swami Swatmarama) provided detailed instruction on asana, pranayama, mudra (energetic seals), and bandha (locks) — the physical toolkit largely absent in Patanjali's Sutras.",
+      deeper: "Hatha yoga views the body as an instrument of liberation: purify the physical vehicle, and the mind naturally settles. This is the complementary perspective to Patanjali's more mind-first approach."
+    },
+    {
+      cat: "Cultural Responsibility",
+      q: "As a yoga professional, acknowledging yoga's Indian roots serves to:",
+      opts: ["Limit yoga's universal appeal", "Honour the tradition, prevent appropriation, and preserve philosophical depth", "Make classes less accessible to Western students", "Restrict yoga to Hindus only"],
+      ans: 1,
+      exp: "Acknowledging yoga's origins is not exclusionary — it is honest. It honours the generations of Indian sages, teachers, and practitioners who developed and preserved these teachings. It also guards against reducing yoga to mere physical fitness.",
+      deeper: "Vethathiri Maharishi, while making yoga universally accessible, was always clear about its Tamil and Indian cultural heritage. Universal does not mean rootless."
+    },
+    {
+      cat: "Vethathiri & Teaching",
+      q: "Vethathiri Maharishi urged yoga teachers to see students as:",
+      opts: ["Disciples who must follow the teacher's instructions fully", "Fellow seekers on the same journey of self-realisation", "Blank slates to be filled with yogic knowledge", "Patients requiring treatment through yoga therapy"],
+      ans: 1,
+      exp: "Vethathiri's relational philosophy of teaching was rooted in equality and mutual respect. The teacher is slightly further along a shared path, not an authority above the student. This stance cultivates humility in the teacher and dignity in the student.",
+      deeper: "This mirrors the Upanishadic model — Guru means 'one who removes darkness', not 'one who dominates'. The relationship is service, not hierarchy."
+    },
+    {
+      cat: "Professional Integration",
+      q: "Which practice combination most effectively embodies both Patanjali's classical yoga and Vethathiri's SKY Yoga approach for daily professional life?",
+      opts: ["Advanced asana practice for 2 hours daily", "Morning pranayama, evening introspection/neutralisation, and ongoing svadhyaya", "Attending weekly group yoga classes and reading yoga books", "Teaching 6 classes per day as active practice"],
+      ans: 1,
+      exp: "Morning pranayama addresses the body and prana (Patanjali's 4th limb); evening introspection/neutralisation is Vethathiri's central daily discipline; svadhyaya is Patanjali's niyama AND a living professional practice. Together they form an integrated daily sadhana.",
+      deeper: "Consistency matters more than intensity. A modest daily practice sustained over years creates more transformation than irregular intensive retreats."
+    },
+    {
+      cat: "The Living Tradition",
+      q: "The deepest reason yoga has endured for millennia is:",
+      opts: ["Its physical health benefits have been scientifically proven", "It can be monetised through classes and teacher training", "It works — it reliably facilitates inner transformation and peace when genuinely practised", "It has been promoted by global institutions and celebrities"],
+      ans: 2,
+      exp: "Yoga endures because it works. Across millennia, cultures, and teachers — from Patanjali to Vethathiri — the core promise is the same: practise sincerely and you will know yourself more deeply, suffer less, and contribute more fully to the world.",
+      deeper: "This is the invitation you carry as a yoga professional. Not to sell a product, but to transmit a living tradition that has transformed lives for thousands of years."
+    }
+  ]
+};
+
+let user = null;
+let state = {
+  currentRound: 1,
+  currentQ: 0,
+  scores: [0, 0, 0],
+  answers: [[], [], []],
+  completed: [false, false, false],
+  startTime: null
+};
+let wall = [];
+
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + id).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  const map = { home: 0, reg: 1, wall: 5 };
+  if (map[id] !== undefined) document.querySelectorAll('.nav-btn')[map[id]].classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+function tryOpenNotes(round) {
+  if (!user) {
+    showPage('reg');
+    return;
+  }
+  if (round === 1 || state.completed[round - 2]) {
+    showPage('notes' + round);
+    const btns = document.querySelectorAll('.nav-btn');
+    btns[round + 1].classList.add('active');
+    document.querySelectorAll('.nav-btn').forEach((b, i) => { if (i !== round + 1) b.classList.remove('active'); });
+  } else {
+    alert('Please complete Round ' + (round - 1) + ' first.');
+  }
+}
+
+function register() {
+  const name = document.getElementById('regName').value.trim();
+  const email = document.getElementById('regEmail').value.trim();
+  const phone = document.getElementById('regPhone').value.trim();
+  const city = document.getElementById('regCity').value.trim();
+  const lineage = document.getElementById('regLineage').value.trim();
+  const years = document.getElementById('regYears').value;
+  const word = document.getElementById('regWord').value.trim();
+  if (!name || !city) { alert('Please enter your name and city to continue.'); return; }
+  user = { name, email, phone, city, lineage, years, word };
+  wall.push({ ...user, rounds: 0 });
+  renderWall();
+  unlockNav(1);
+
+  // Formspree submission — replace YOUR_FORMSPREE_ID with your actual ID from formspree.io
+  const FORMSPREE_ID = 'YOUR_FORMSPREE_ID';
+  if (FORMSPREE_ID !== 'YOUR_FORMSPREE_ID') {
+    fetch('https://formspree.io/f/' + FORMSPREE_ID, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        _subject: 'Yoga Quiz Registration — ' + name,
+        Name: name,
+        Email: email || '(not provided)',
+        Phone: phone || '(not provided)',
+        City: city,
+        Lineage: lineage || '(not provided)',
+        Years: years || '(not provided)',
+        'Yoga means': word || '(not provided)',
+        Timestamp: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })
+      })
+    }).catch(() => {});
+  }
+
+  showPage('home');
+}
+
+function unlockNav(round) {
+  const navBtn = document.querySelectorAll('.nav-btn')[round + 1];
+  navBtn.classList.remove('locked');
+  navBtn.querySelector('.lock-icon').textContent = '';
+  if (round === 1) {
+    document.getElementById('card2') && null;
+  }
+}
+
+function startQuiz(round) {
+  state.currentRound = round;
+  state.currentQ = 0;
+  state.startTime = Date.now();
+  showPage('quiz');
+  document.getElementById('qRoundLabel').textContent = 'Round ' + round;
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const round = state.currentRound;
+  const qi = state.currentQ;
+  const qs = Q[round];
+  const total = qs.length;
+  const q = qs[qi];
+  const pct = Math.round(((qi) / total) * 100);
+
+  document.getElementById('qProgressLabel').textContent = 'Question ' + (qi + 1) + ' of ' + total;
+  document.getElementById('progressFill').style.width = pct + '%';
+
+  const labels = ['A', 'B', 'C', 'D'];
+  const html = `
+    <div class="q-category">${q.cat}</div>
+    <div class="q-text">${q.q}</div>
+    <div class="options-grid" id="optGrid">
+      ${q.opts.map((o, i) => `
+        <button class="option-btn" id="opt${i}" onclick="selectOpt(${i})">
+          <span class="option-label">${labels[i]}</span>
+          <span>${o}</span>
+        </button>
+      `).join('')}
+    </div>
+    ${q.cat === 'Professional Practice' || q.cat === 'Vethathiri & Teaching' || q.cat === 'The Living Tradition' ? `
+    <div class="reflection-box">
+      <label>Your personal reflection (optional — 1–2 sentences):</label>
+      <textarea id="reflText" placeholder="How does this connect to your own teaching experience?"></textarea>
+    </div>` : ''}
+    <div class="explanation-card" id="expCard">
+      <div class="exp-label">Explanation</div>
+      <p>${q.exp}</p>
+      <p class="deeper">↳ Deepen this: ${q.deeper}</p>
+    </div>
+    <div class="quiz-nav">
+      <span class="time-note" id="timeNote"></span>
+      <button class="btn-primary" id="nextBtn" style="width:auto;display:none;" onclick="nextQ()">
+        ${qi + 1 < total ? 'Next Question →' : 'See Results →'}
+      </button>
+    </div>
+  `;
+  document.getElementById('quizContent').innerHTML = html;
+}
+
+function selectOpt(idx) {
+  const round = state.currentRound;
+  const qi = state.currentQ;
+  const q = Q[round][qi];
+  const correct = q.ans;
+  const opts = document.querySelectorAll('.option-btn');
+  opts.forEach(b => b.disabled = true);
+  opts[idx].classList.add(idx === correct ? 'correct' : 'wrong');
+  if (idx !== correct) opts[correct].classList.add('correct');
+
+  const elapsed = Math.round((Date.now() - state.startTime) / 1000);
+  document.getElementById('timeNote').textContent = elapsed + 's elapsed this round';
+
+  const refl = document.getElementById('reflText');
+  state.answers[round - 1].push({
+    q: q.q,
+    chosen: q.opts[idx],
+    correct: q.opts[correct],
+    isCorrect: idx === correct,
+    exp: q.exp,
+    reflection: refl ? refl.value : ''
+  });
+  if (idx === correct) state.scores[round - 1]++;
+
+  document.getElementById('expCard').classList.add('show');
+  document.getElementById('nextBtn').style.display = 'inline-block';
+}
+
+function nextQ() {
+  const round = state.currentRound;
+  const total = Q[round].length;
+  state.currentQ++;
+  if (state.currentQ >= total) {
+    endRound(round);
+  } else {
+    renderQuestion();
+  }
+}
+
+function endRound(round) {
+  state.completed[round - 1] = true;
+  const wallEntry = wall.find(w => w.name === user.name);
+  if (wallEntry) wallEntry.rounds = state.completed.filter(Boolean).length;
+  renderWall();
+
+  const score = state.scores[round - 1];
+  const total = Q[round].length;
+
+  if (round < 3) {
+    unlockNav(round + 1);
+    const card = document.getElementById('card' + (round + 1));
+    if (card) { card.classList.remove('locked'); }
+    const tag = document.getElementById('tag' + (round + 1));
+    if (tag) { tag.className = 'round-tag open'; tag.textContent = 'Open'; }
+    const action = document.getElementById('actionR' + (round + 1));
+    if (action) action.textContent = 'Read notes →';
+  }
+
+  document.getElementById('scoreDisplay').textContent = score + '/' + total;
+  document.getElementById('resultTitle').textContent = round < 3 ? 'Round ' + round + ' Complete' : '';
+  document.getElementById('resultMsg').textContent = score === total
+    ? 'Outstanding — you answered every question correctly in Round ' + round + '.'
+    : 'You got ' + score + ' of ' + total + '. Every question you explore adds to your understanding.';
+
+  const cont = document.getElementById('continueBtn');
+  if (round < 3) {
+    cont.textContent = 'Continue to Round ' + (round + 1) + ' →';
+    cont.onclick = () => tryOpenNotes(round + 1);
+    cont.style.display = '';
+  } else {
+    cont.style.display = 'none';
+    showFinal();
+    return;
+  }
+
+  const reviewList = document.getElementById('reviewList');
+  reviewList.innerHTML = state.answers[round - 1].map(a => `
+    <div class="review-item">
+      <div class="rq">${a.q}</div>
+      <div class="ra ${a.isCorrect ? 'correct' : 'wrong'}">${a.isCorrect ? '✓' : '✗'} Your answer: ${a.chosen}</div>
+      ${!a.isCorrect ? `<div class="ra correct">Correct: ${a.correct}</div>` : ''}
+      <div class="re">${a.exp}</div>
+      ${a.reflection ? `<div class="re" style="border-top:none; margin-top:0;"><em>Your reflection:</em> ${a.reflection}</div>` : ''}
+    </div>
+  `).join('');
+
+  showPage('result');
+}
+
+function showFinal() {
+  const total = state.scores.reduce((a, b) => a + b, 0);
+  const maxTotal = Object.values(Q).reduce((a, qs) => a + qs.length, 0);
+  document.getElementById('finalScoreDisplay').textContent = total + '/' + maxTotal;
+  document.getElementById('finalMsg').textContent = `You answered ${total} of ${maxTotal} questions correctly across all three rounds. ${total >= maxTotal * 0.85 ? 'Exceptional commitment to learning.' : 'Every round deepened your understanding — that is the purpose.'}`;
+
+  const all = state.answers.flat();
+  document.getElementById('finalReviewList').innerHTML = `
+    <div class="answers-review">
+      <h3>Full Answer Review — All Rounds</h3>
+      ${all.map(a => `
+        <div class="review-item">
+          <div class="rq">${a.q}</div>
+          <div class="ra ${a.isCorrect ? 'correct' : 'wrong'}">${a.isCorrect ? '✓' : '✗'} ${a.chosen}</div>
+          ${!a.isCorrect ? `<div class="ra correct">Correct: ${a.correct}</div>` : ''}
+          <div class="re">${a.exp}</div>
+        </div>
+      `).join('')}
+    </div>`;
+
+  showPage('final');
+}
+
+function continueJourney() {}
+
+function generateCert() {
+  const canvas = document.getElementById('cert-canvas');
+  const ctx = canvas.getContext('2d');
+  const W = 1200, H = 848;
+  ctx.clearRect(0, 0, W, H);
+
+  ctx.fillStyle = '#fdf9f2';
+  ctx.fillRect(0, 0, W, H);
+
+  ctx.strokeStyle = '#c9a84c';
+  ctx.lineWidth = 3;
+  ctx.strokeRect(24, 24, W - 48, H - 48);
+  ctx.lineWidth = 1;
+  ctx.strokeRect(34, 34, W - 68, H - 68);
+
+  const drawMandalaAt = (cx, cy, r) => {
+    ctx.save();
+    ctx.globalAlpha = 0.08;
+    ctx.strokeStyle = '#c9a84c';
+    ctx.lineWidth = 1;
+    for (let i = 0; i < 8; i++) {
+      const angle = (i / 8) * Math.PI * 2;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(cx + Math.cos(angle) * r, cy + Math.sin(angle) * r);
+      ctx.stroke();
+    }
+    for (let ri of [r * 0.3, r * 0.6, r]) {
+      ctx.beginPath();
+      ctx.arc(cx, cy, ri, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.restore();
+  };
+  drawMandalaAt(120, 120, 90);
+  drawMandalaAt(W - 120, 120, 90);
+  drawMandalaAt(120, H - 120, 90);
+  drawMandalaAt(W - 120, H - 120, 90);
+
+  ctx.fillStyle = '#0d1f2d';
+  ctx.font = '14px serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('VETHATHIRI MAHARISHI COLLEGE OF YOGA · WORLD YOGA DAY · 21 JUNE 2026', W / 2, 100);
+
+  ctx.fillStyle = '#c9a84c';
+  ctx.font = 'bold 48px Georgia, serif';
+  ctx.fillText('Certificate of Participation', W / 2, 200);
+
+  ctx.fillStyle = '#5a4a30';
+  ctx.font = '20px Georgia, serif';
+  ctx.fillText('This certifies that', W / 2, 270);
+
+  ctx.fillStyle = '#0d1f2d';
+  ctx.font = 'bold 52px Georgia, serif';
+  ctx.fillText(user ? user.name : 'Participant', W / 2, 350);
+
+  ctx.fillStyle = '#5a4a30';
+  ctx.font = '18px Georgia, serif';
+  ctx.fillText('from ' + (user ? user.city : '') + (user && user.lineage ? ' · ' + user.lineage : ''), W / 2, 390);
+
+  ctx.fillStyle = '#5a4a30';
+  ctx.font = '18px Georgia, serif';
+  ctx.fillText('has completed the', W / 2, 450);
+
+  ctx.fillStyle = '#1a4a6b';
+  ctx.font = 'bold 28px Georgia, serif';
+  ctx.fillText('Yoga Day 2026 Learning Quiz', W / 2, 495);
+
+  ctx.fillStyle = '#5a4a30';
+  ctx.font = '16px Georgia, serif';
+  ctx.fillText('Three rounds spanning Traditional Yoga, Vethathiri Maharishi\'s Sky Yoga,', W / 2, 540);
+  ctx.fillText('and the integration of yogic wisdom in professional practice.', W / 2, 565);
+
+  const total = state.scores.reduce((a, b) => a + b, 0);
+  const maxTotal = Object.values(Q).reduce((a, qs) => a + qs.length, 0);
+
+  ctx.fillStyle = '#0d1f2d';
+  ctx.font = 'bold 22px Georgia, serif';
+  ctx.fillText('Score: ' + total + ' / ' + maxTotal, W / 2, 630);
+
+  ctx.strokeStyle = '#c9a84c';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(W / 2 - 200, 660);
+  ctx.lineTo(W / 2 + 200, 660);
+  ctx.stroke();
+
+  ctx.fillStyle = '#5a4a30';
+  ctx.font = 'italic 15px Georgia, serif';
+  ctx.fillText('"Yoga for One Earth, One Health" · Not a competition, but a community of learning', W / 2, 690);
+
+  ctx.fillStyle = '#c9a84c';
+  ctx.font = '13px sans-serif';
+  ctx.fillText('International Yoga Day · 21 June 2026 · Inspired by Vethathiri Maharishi\'s vision of universal peace', W / 2, 790);
+
+  const link = document.createElement('a');
+  link.download = 'YogaDay2026_Certificate_' + (user ? user.name.replace(/\s+/g, '_') : 'Participant') + '.png';
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+}
+
+function shareWhatsApp() {
+  const round = state.currentRound;
+  const score = state.scores[round - 1];
+  const total = Q[round].length;
+  const name = user ? user.name : 'A participant';
+  const pageUrl = window.location.href.split('?')[0];
+  const msg = `🧘 *Yoga Day 2026 Learning Quiz*\n\n` +
+    `I just completed Round ${round} of the Yoga Quiz organised by *Vethathiri Maharishi College of Yoga*!\n\n` +
+    `📚 Score: ${score}/${total}\n` +
+    `🌿 Theme: Yoga for One Earth, One Health\n\n` +
+    `Join the journey → ${pageUrl}\n\n` +
+    `_Not a competition — a community of learning_ 🕉️`;
+  window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank');
+}
+
+function shareWhatsAppFinal() {
+  const total = state.scores.reduce((a, b) => a + b, 0);
+  const maxTotal = Object.values(Q).reduce((a, qs) => a + qs.length, 0);
+  const name = user ? user.name : 'A participant';
+  const pageUrl = window.location.href.split('?')[0];
+  const msg = `🕉️ *Yoga Day 2026 — All 3 Rounds Complete!*\n\n` +
+    `I have completed the full Yoga Learning Quiz by *Vethathiri Maharishi College of Yoga*!\n\n` +
+    `✅ Total Score: ${total}/${maxTotal}\n` +
+    `📜 Certificate earned\n` +
+    `🌍 Theme: Yoga for One Earth, One Health\n\n` +
+    `Take the quiz → ${pageUrl}\n\n` +
+    `_Traditional Yoga · SKY Yoga · Professional Practice_ 🧘`;
+  window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank');
+}
+
+
+  const grid = document.getElementById('wallGrid');
+  if (!grid) return;
+  const initials = name => name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2);
+  const badge = n => n === 0 ? '' : n >= 3 ? '<span class="wall-badge done">All 3 rounds</span>' : '<span class="wall-badge done">' + n + ' round' + (n > 1 ? 's' : '') + '</span>';
+
+  const sample = [
+    { name: 'Priya Subramaniam', city: 'Chennai', lineage: 'SKY Yoga', rounds: 3 },
+    { name: 'Arjun Krishnan', city: 'Coimbatore', lineage: 'Iyengar', rounds: 2 },
+    { name: 'Meena Devi', city: 'Madurai', lineage: 'Sivananda', rounds: 3 },
+    { name: 'Ravi Shankar P', city: 'Bengaluru', lineage: 'Ashtanga', rounds: 1 },
+    { name: 'Lakshmi Nair', city: 'Kochi', lineage: 'Viniyoga', rounds: 2 },
+    { name: 'Deepa Raghavan', city: 'Pondicherry', lineage: 'SKY Yoga', rounds: 3 },
+  ];
+
+  const all = [...sample, ...wall.filter(w => !sample.find(s => s.name === w.name))];
+  grid.innerHTML = all.map(p => `
+    <div class="wall-card">
+      <div class="wall-avatar">${initials(p.name)}</div>
+      <div class="wall-name">${p.name}</div>
+      <div class="wall-meta">${p.city}${p.lineage ? '<br>' + p.lineage : ''}</div>
+      <div class="wall-badges">${badge(p.rounds)}</div>
+    </div>
+  `).join('');
+}
+
+renderWall();
+</script>
+</body>
+</html>
